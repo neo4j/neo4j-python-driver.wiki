@@ -8,7 +8,7 @@ Welcome to the neo4j-python-driver wiki!
 
 Driver API: Coming soon. The API is almost the same as 1.0.
 
-Driver manual: Coming soon. As the API is almost the same with 1.0, most of the 1.0 manual is also applicable to this version.
+Driver manual: Coming soon. As the API is almost the same as 1.0, most of the 1.0 manual is also applicable to this version.
 
 
 ## Driver 1.0
