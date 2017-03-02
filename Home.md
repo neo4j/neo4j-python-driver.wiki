@@ -3,6 +3,9 @@ Welcome to the neo4j-python-driver wiki!
 
 [Recent releases] (https://github.com/neo4j/neo4j-python-driver/releases)
 
+## Driver 1.2
+[Changelog] (https://github.com/neo4j/neo4j-python-driver/wiki/1.2-changelog): The changelog of this driver version
+
 ## Driver 1.1
 [Changelog] (https://github.com/neo4j/neo4j-python-driver/wiki/1.1-changelog): The changelog of this driver version
 
