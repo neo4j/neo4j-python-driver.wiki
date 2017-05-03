@@ -18,7 +18,7 @@ Welcome to the neo4j-python-driver wiki!
 
 [Driver API](http://neo4j.com/docs/api/python-driver/1.1/): The API doc of Neo4j Python driver v 1.1
 
-[Driver manual](http://neo4j.com/docs/developer-manual/3.0/index.html#driver-manual-index): Rich examples about how to use the driver with 3.0 server
+[Driver manual](http://neo4j.com/docs/developer-manual/3.0/drivers/): Rich examples about how to use the driver with 3.0 server
 
 
 ## Driver 1.0
