@@ -5,7 +5,7 @@ Welcome to the neo4j-python-driver wiki!
 
 ## Driver 1.7
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/1.7-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/1.7-preview/)  
+[API doc](https://neo4j.com/docs/api/python-driver/1.7)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.5/drivers/)
 
 ## Driver 1.6
