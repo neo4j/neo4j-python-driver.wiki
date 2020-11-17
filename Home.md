@@ -6,7 +6,7 @@ Welcome to the neo4j-python-driver wiki!
 ## Driver Migration Guide
 Please read our [Driver Migration Guide](https://neo4j.com/docs/migration-guide/4.0/upgrade-driver/) for guidance and breaking changes when migrating from 1.7 drivers to 4.X drivers.
 
-## Driver 4.2 (not released)
+## Driver 4.2
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/4.2-changelog)  
 [API doc](https://neo4j.com/docs/api/python-driver/4.2)  
 [Driver manual](https://neo4j.com/docs/driver-manual/4.2/)
