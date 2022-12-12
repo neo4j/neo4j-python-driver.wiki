@@ -12,7 +12,7 @@ Please read our [Driver Migration Guide](https://neo4j.com/docs/migration-guide/
 [API doc 5.2](https://neo4j.com/docs/api/python-driver/5.2/)  
 [API doc 5.1](https://neo4j.com/docs/api/python-driver/5.1/)  
 [API doc 5.0](https://neo4j.com/docs/api/python-driver/5.0/)  
-~~Driver manual~~ coming soon
+[Driver manual](https://neo4j.com/docs/python-manual/5/)
 
 ## Driver 4.4
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/4.4-changelog)  
