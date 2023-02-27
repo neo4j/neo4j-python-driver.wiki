@@ -8,67 +8,67 @@ Please read our [Driver Migration Guide](https://neo4j.com/docs/migration-guide/
 
 ## Driver 5.x
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/5.x-changelog)  
-[API doc 5.5](https://neo4j.com/docs/api/python-driver/5.5/)  
-[API doc 5.4](https://neo4j.com/docs/api/python-driver/5.4/)  
-[API doc 5.3](https://neo4j.com/docs/api/python-driver/5.3/)  
-[API doc 5.2](https://neo4j.com/docs/api/python-driver/5.2/)  
-[API doc 5.1](https://neo4j.com/docs/api/python-driver/5.1/)  
-[API doc 5.0](https://neo4j.com/docs/api/python-driver/5.0/)  
+[API docs 5.5](https://neo4j.com/docs/api/python-driver/5.5/)  
+[API docs 5.4](https://neo4j.com/docs/api/python-driver/5.4/)  
+[API docs 5.3](https://neo4j.com/docs/api/python-driver/5.3/)  
+[API docs 5.2](https://neo4j.com/docs/api/python-driver/5.2/)  
+[API docs 5.1](https://neo4j.com/docs/api/python-driver/5.1/)  
+[API docs 5.0](https://neo4j.com/docs/api/python-driver/5.0/)  
 [Driver manual](https://neo4j.com/docs/python-manual/5/)
 
 ## Driver 4.4
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/4.4-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/4.4/)  
+[API docs](https://neo4j.com/docs/api/python-driver/4.4/)  
 [Driver manual](https://neo4j.com/docs/python-manual/4.4/)
 
 ## Driver 4.3
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/4.3-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/4.3/)  
+[API docs](https://neo4j.com/docs/api/python-driver/4.3/)  
 [Driver manual](https://neo4j.com/docs/python-manual/4.3/)
 
 ## Driver 4.2
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/4.2-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/4.2)  
+[API docs](https://neo4j.com/docs/api/python-driver/4.2)  
 [Driver manual](https://neo4j.com/docs/python-manual/4.2/)
 
 ## Driver 4.1
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/4.1-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/4.1)  
+[API docs](https://neo4j.com/docs/api/python-driver/4.1)  
 [Driver manual](https://neo4j.com/docs/driver-manual/4.1/)
 
 ## Driver 4.0
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/4.0-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/4.0)  
+[API docs](https://neo4j.com/docs/api/python-driver/4.0)  
 [Driver manual](https://neo4j.com/docs/driver-manual/4.0/)
 
 ## Driver 1.7
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/1.7-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/1.7)  
+[API docs](https://neo4j.com/docs/api/python-driver/1.7)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.5/drivers/)
 
 ## Driver 1.6
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/1.6-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/1.6/)  
+[API docs](https://neo4j.com/docs/api/python-driver/1.6/)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.4/drivers/)
 
 ## Driver 1.5
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/1.5-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/1.5-preview/)  
+[API docs](https://neo4j.com/docs/api/python-driver/1.5-preview/)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.3/drivers/)
 
 ## Driver 1.4
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/1.4-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/1.4/)  
+[API docs](https://neo4j.com/docs/api/python-driver/1.4/)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.2/drivers/)
 
 ## Driver 1.3
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/1.3-changelog)  
-[API doc](https://neo4j.com/docs/api/python-driver/1.3/)  
+[API docs](https://neo4j.com/docs/api/python-driver/1.3/)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.2/drivers/)
 
 ## Driver 1.2
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/1.2-changelog): The changelog of this driver version  
-[API doc](http://neo4j.com/docs/api/python-driver/1.2/): The API doc of Neo4j Python driver v 1.2  
+[API docs](http://neo4j.com/docs/api/python-driver/1.2/): The API doc of Neo4j Python driver v 1.2  
 [Manual](http://neo4j.com/docs/developer-manual/3.1/drivers/): Rich example about how to use the driver with 3.1 server
 
 ## Driver 1.1
