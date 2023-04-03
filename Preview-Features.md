@@ -8,11 +8,13 @@ the GA status.
 Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo4j-python-driver/wiki/preview-features where users can
 share their initial impressions and thoughts.
 
+
 ## Currently in Preview
- - `driver.execute_query` (since 5.5.0)
+### `driver.execute_query`
 
-   A simplified way of interacting with the driver that provides a better learning curve for new users but also reduce the needed boilerplate for many use-cases.
+A simplified way of interacting with the driver that provides a better learning curve for new users but also reduce the needed boilerplate for many use-cases.
 
-   https://github.com/neo4j/neo4j-go-driver/discussions/441
+Feedback is welcome: https://github.com/neo4j/neo4j-go-driver/discussions/441
+
 
 ## Formerly in Preview
