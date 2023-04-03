@@ -12,6 +12,9 @@ share their initial impressions and thoughts.
 ## Currently in Preview
 ### `driver.execute_query`
 
+ * Introduced: `5.5.0`
+ * Stable since: *not yet*
+
 A simplified way of interacting with the driver that provides a better learning curve for new users but also reduce the needed boilerplate for many use-cases.
 
 Feedback is welcome: https://github.com/neo4j/neo4j-go-driver/discussions/441
