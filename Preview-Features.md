@@ -1,5 +1,4 @@
-# Preview Features
-The preview features are new features that are a candidate for a future <abbr title="Generally Available">GA</abbr> status.
+Preview features are new features that are candidates for a future <abbr title="Generally Available">GA</abbr> status.
 
 This enables users to try the feature out and maintainers to refine and update it. Preview features are not considered to be experimental, temporary or unstable. However, they may change more rapidly, without following the usual deprecation cycle.
 
