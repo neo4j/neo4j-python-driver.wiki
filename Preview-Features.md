@@ -9,7 +9,7 @@ Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo
 share their initial impressions and thoughts.
 
 ## Currently in Preview
- - `execute_query` (since 5.5.0)
+ - `driver.execute_query` (since 5.5.0)
 
    A simplified way of interacting with the driver that provides a better learning curve for new users but also reduce the needed boilerplate for many use-cases.
 
