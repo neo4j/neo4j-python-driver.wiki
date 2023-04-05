@@ -13,7 +13,7 @@ share their initial impressions and thoughts.
 ### `driver.execute_query`
 
  * Introduced: `5.5.0`
- * Stable since: *not yet*
+ * Stable since: *not yet* (scheduled for `5.8.0`)
 
 A simplified way of interacting with the driver that provides a better learning curve for new users but also reduce the needed boilerplate for many use-cases.
 
