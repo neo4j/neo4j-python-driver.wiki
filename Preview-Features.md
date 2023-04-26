@@ -5,8 +5,7 @@ This enables users to try the feature out and maintainers to refine and update i
 Most preview features are expected to be granted the GA status unless some unexpected conditions arise. Due to the increased flexibility of the preview status, user feedback is encouraged so that it can be considered before
 the GA status.
 
-Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo4j-python-driver/wiki/preview-features where users can
-share their initial impressions and thoughts.
+Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo4j-python-driver/discussions/categories/preview-features where users can share their initial impressions and thoughts.
 
 
 ## Currently in Preview
