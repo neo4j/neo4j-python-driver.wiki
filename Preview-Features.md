@@ -17,7 +17,7 @@ share their initial impressions and thoughts.
 
 A simplified way of interacting with the driver that provides a better learning curve for new users but also reduce the needed boilerplate for many use-cases.
 
-Feedback is welcome: https://github.com/neo4j/neo4j-go-driver/discussions/441
+Feedback is welcome: https://github.com/neo4j/neo4j-python-driver/discussions/896
 
 
 ## Formerly in Preview
