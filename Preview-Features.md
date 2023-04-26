@@ -10,14 +10,24 @@ share their initial impressions and thoughts.
 
 
 ## Currently in Preview
+### Re-Authentication
+
+ * Introduced: `5.8.0`
+ * Stable since: *not yet*
+
+Contains two closely related features:
+ * auth rotation: changing the authentication information using auth managers without having to re-instantiate the driver
+ * session auth/user switching: changing the authentication information for only one session
+
+Feedback is welcome: https://github.com/neo4j/neo4j-python-driver/discussions/921
+
+
+## Formerly in Preview
 ### `driver.execute_query`
 
  * Introduced: `5.5.0`
- * Stable since: *not yet* (scheduled for `5.8.0`)
+ * Stable since: `5.8.0`
 
 A simplified way of interacting with the driver that provides a better learning curve for new users but also reduce the needed boilerplate for many use-cases.
 
 Feedback is welcome: https://github.com/neo4j/neo4j-python-driver/discussions/896
-
-
-## Formerly in Preview
