@@ -9,6 +9,7 @@ Welcome to the neo4j-python-driver wiki!
 ## Changelog
 ### Driver 5.x
 [Changelog](https://github.com/neo4j/neo4j-python-driver/wiki/5.x-changelog)  
+[API docs 5.8](https://neo4j.com/docs/api/python-driver/5.8/)  
 [API docs 5.7](https://neo4j.com/docs/api/python-driver/5.7/)  
 [API docs 5.6](https://neo4j.com/docs/api/python-driver/5.6/)  
 [API docs 5.5](https://neo4j.com/docs/api/python-driver/5.5/)  
