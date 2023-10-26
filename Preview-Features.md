@@ -9,10 +9,14 @@ Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo
 
 
 ## Currently in Preview
+(none)
+
+
+## Formerly in Preview
 ### Re-Authentication
 
  * Introduced: `5.8.0`
- * Stable since: *not yet*
+ * Stable since: `5.14.0`
 
 Contains two closely related features:
  * auth rotation: changing the authentication information using auth managers without having to re-instantiate the driver
@@ -20,8 +24,6 @@ Contains two closely related features:
 
 Feedback is welcome: https://github.com/neo4j/neo4j-python-driver/discussions/921
 
-
-## Formerly in Preview
 ### `driver.execute_query`
 
  * Introduced: `5.5.0`
