@@ -22,7 +22,7 @@ Contains two closely related features:
  * auth rotation: changing the authentication information using auth managers without having to re-instantiate the driver
  * session auth/user switching: changing the authentication information for only one session
 
-Feedback is welcome: https://github.com/neo4j/neo4j-python-driver/discussions/921
+Feedback was collected in: https://github.com/neo4j/neo4j-python-driver/discussions/921
 
 ### `driver.execute_query`
 
