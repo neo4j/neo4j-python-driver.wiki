@@ -9,7 +9,14 @@ Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo
 
 
 ## Currently in Preview
-(none)
+### mTLS for 2FA
+
+ * Introduced: `5.19.0`
+ * Stable since: not yet
+
+Allows the driver to use client side certificates (mutual TLS) as a seconds authentication factor.
+
+Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1031
 
 
 ## Formerly in Preview
