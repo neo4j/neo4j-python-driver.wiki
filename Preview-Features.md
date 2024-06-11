@@ -9,6 +9,15 @@ Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo
 
 
 ## Currently in Preview
+### Convenient DBMS notifications
+
+ * Introduced: `5.21.0`
+ * Stable since: not yet
+
+Provides a more convenient way of consuming server-side notifications (including warnings).
+
+Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1064
+
 ### mTLS for 2FA
 
  * Introduced: `5.19.0`
