@@ -9,6 +9,15 @@ Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo
 
 
 ## Currently in Preview
+### GQL compliant statuses in `ResultSummary`
+
+ * Introduced: `5.22.0`
+ * Stable since: not yet
+
+Expose `GQLSTATUS`es for successful queries.
+
+Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1067
+
 ### Convenient DBMS notifications
 
  * Introduced: `5.21.0`
