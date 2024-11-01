@@ -9,6 +9,14 @@ Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo
 
 
 ## Currently in Preview
+### GQL errors
+
+ * Introduced: `5.26.0`
+ * Stable since: not yet
+
+Expose `GQLSTATUS`es in errors.
+
+Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1113
 ### GQL compliant statuses in `ResultSummary`
 
  * Introduced: `5.22.0`
