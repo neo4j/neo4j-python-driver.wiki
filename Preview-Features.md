@@ -35,17 +35,17 @@ Provides a more convenient way of consuming server-side notifications (including
 
 Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1064
 
+
+## Formerly in Preview
 ### mTLS for 2FA
 
  * Introduced: `5.19.0`
- * Stable since: not yet
+ * Stable since: `5.27.0`
 
 Allows the driver to use client side certificates (mutual TLS) as a seconds authentication factor.
 
-Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1031
+Feedback was collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1031
 
-
-## Formerly in Preview
 ### Re-Authentication
 
  * Introduced: `5.8.0`
