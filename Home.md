@@ -24,7 +24,7 @@ Welcome to the neo4j-python-driver wiki!
 
 ## Documentation
 ### Driver 5.x
-[API docs 5.28 (LTS))](https://neo4j.com/docs/api/python-driver/5.28/)  
+[API docs 5.28](https://neo4j.com/docs/api/python-driver/5.28/) (LTS)  
 [API docs 5.27](https://neo4j.com/docs/api/python-driver/5.27/)  
 [API docs 5.26](https://neo4j.com/docs/api/python-driver/5.26/)  
 [API docs 5.25](https://neo4j.com/docs/api/python-driver/5.25/)  
@@ -55,7 +55,7 @@ Welcome to the neo4j-python-driver wiki!
 [API docs 5.0](https://neo4j.com/docs/api/python-driver/5.0/)  
 [Driver manual](https://neo4j.com/docs/python-manual/5/)  
 
-### Driver 4.4
+### Driver 4.4 (LTS)
 [API docs](https://neo4j.com/docs/api/python-driver/4.4/)  
 [Driver manual](https://neo4j.com/docs/python-manual/4.4/)  
 
