@@ -17,17 +17,18 @@ Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo
 Expose `GQLSTATUS`es in errors.
 
 Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1113
+
+
+## Formerly in Preview
 ### GQL compliant statuses in `ResultSummary`
 
  * Introduced: `5.22.0`
- * Stable since: not yet
+ * Stable since: `6.0.0`
 
 Expose `GQLSTATUS`es for successful queries.
 
 Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1067
 
-
-## Formerly in Preview
 ### Convenient DBMS notifications
 
  * Introduced: `5.21.0`
