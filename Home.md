@@ -7,6 +7,7 @@ Welcome to the neo4j-python-driver wiki!
 [Preview Features](https://github.com/neo4j/neo4j-python-driver/wiki/preview-features)
 
 ## Changelog
+[Driver 6.x](https://github.com/neo4j/neo4j-python-driver/wiki/6.x-changelog)  
 [Driver 5.x](https://github.com/neo4j/neo4j-python-driver/wiki/5.x-changelog)  
 [Driver 4.4](https://github.com/neo4j/neo4j-python-driver/wiki/4.4-changelog)  
 [Driver 4.3](https://github.com/neo4j/neo4j-python-driver/wiki/4.3-changelog)  
