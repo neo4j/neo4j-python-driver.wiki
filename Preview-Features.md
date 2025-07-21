@@ -26,17 +26,17 @@ Expose `GQLSTATUS`es for successful queries.
 
 Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1067
 
+
+## Formerly in Preview
 ### Convenient DBMS notifications
 
  * Introduced: `5.21.0`
- * Stable since: not yet
+ * Stable since: `6.0.0`
 
 Provides a more convenient way of consuming server-side notifications (including warnings).
 
-Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1064
+Feedback was collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1064
 
-
-## Formerly in Preview
 ### mTLS for 2FA
 
  * Introduced: `5.19.0`
