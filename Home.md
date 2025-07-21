@@ -24,6 +24,9 @@ Welcome to the neo4j-python-driver wiki!
 [Driver 1.0](https://github.com/neo4j/neo4j-python-driver/wiki/1.0-changelog)  
 
 ## Documentation
+### Driver 6.x
+[API docs 6.0](https://neo4j.com/docs/api/python-driver/6.0/) (alpha, API might change until GA)
+
 ### Driver 5.x
 [API docs 5.28](https://neo4j.com/docs/api/python-driver/5.28/) (LTS)  
 [API docs 5.27](https://neo4j.com/docs/api/python-driver/5.27/)  
