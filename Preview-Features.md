@@ -27,7 +27,7 @@ Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussio
 
 Expose `GQLSTATUS`es for successful queries.
 
-Feedback is collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1067
+Feedback was collected in: https://github.com/neo4j/neo4j-python-driver/discussions/1067
 
 ### Convenient DBMS notifications
 
