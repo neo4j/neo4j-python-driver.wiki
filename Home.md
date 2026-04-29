@@ -60,54 +60,54 @@ Welcome to the neo4j-python-driver wiki!
 [API docs 5.0](https://neo4j.com/docs/api/python-driver/5.0/)  
 [Driver manual](https://neo4j.com/docs/python-manual/5/)  
 
-### Driver 4.4 (LTS)
+### Driver 4.4 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/4.4/)  
 [Driver manual](https://neo4j.com/docs/python-manual/4.4/)  
 
-### Driver 4.3
+### Driver 4.3 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/4.3/)  
 [Driver manual](https://neo4j.com/docs/python-manual/4.3/)  
 
-### Driver 4.2
+### Driver 4.2 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/4.2)  
 [Driver manual](https://neo4j.com/docs/python-manual/4.2/)  
 
-### Driver 4.1
+### Driver 4.1 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/4.1)  
 [Driver manual](https://neo4j.com/docs/driver-manual/4.1/)  
 
-### Driver 4.0
+### Driver 4.0 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/4.0)  
 [Driver manual](https://neo4j.com/docs/driver-manual/4.0/)  
 
-### Driver 1.7
+### Driver 1.7 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/1.7)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.5/drivers/)  
 
-### Driver 1.6
+### Driver 1.6 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/1.6/)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.4/drivers/)  
 
-### Driver 1.5
+### Driver 1.5 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/1.5-preview/)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.3/drivers/)  
 
-### Driver 1.4
+### Driver 1.4 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/1.4/)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.2/drivers/)  
 
-### Driver 1.3
+### Driver 1.3 (EOL)
 [API docs](https://neo4j.com/docs/api/python-driver/1.3/)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.2/drivers/)  
 
-### Driver 1.2
+### Driver 1.2 (EOL)
 [API docs](http://neo4j.com/docs/api/python-driver/1.2/)  
 [Manual](http://neo4j.com/docs/developer-manual/3.1/drivers/): Rich example about how to use the driver with 3.1 server
 
-### Driver 1.1
+### Driver 1.1 (EOL)
 [Driver API](http://neo4j.com/docs/api/python-driver/1.1/)  
 [Driver manual](http://neo4j.com/docs/developer-manual/3.0/drivers/): Rich examples about how to use the driver with 3.0 server  
 
-### Driver 1.0
+### Driver 1.0 (EOL)
 [Driver API](http://neo4j.com/docs/api/python-driver/1.0/)  
 [Driver manual](http://neo4j.com/docs/developer-manual/3.0/drivers/): Rich examples about how to use the driver  
