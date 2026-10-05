@@ -9,6 +9,13 @@ Every feature gets a dedicated GitHub Discussion at https://github.com/neo4j/neo
 
 
 ## Currently in Preview
+### HTTP Query API support
+
+ * Introduced: `6.4.0`
+ * Stable since: not yet
+
+https://github.com/neo4j/neo4j-python-driver/discussions/1358
+
 ### GQL errors
 
  * Introduced: `5.26.0`
